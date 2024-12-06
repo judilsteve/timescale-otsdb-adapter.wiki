@@ -69,6 +69,8 @@ and time < @query_end
 group by tagset_id, time_bucket
 ```
 
+By making our main SQL query simple and consistent, we make it very easy to optimise our schema with appropriate indices and hypertable tuning parameters. The `point` table essentially only needs to cater to one access pattern; there are scant few edge cases to worry about.
+
 ### Aggregation and Rate Conversion
 
-The best way to understand these is probably to just read the code. Check out [IAggregator](./ReadApi/Aggregator.cs) and [IRateConverter](./ReadApi/Utils/RateConversion.cs).
+The best way to understand these is probably to just read the code. Check out [IAggregator](../blob/main/ReadApi/Aggregator.cs) and [IRateConverter](..blob/main/ReadApi/Utils/RateConversion.cs).
