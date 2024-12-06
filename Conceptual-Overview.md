@@ -73,4 +73,4 @@ By making our main SQL query simple and consistent, we make it very easy to opti
 
 ### Aggregation and Rate Conversion
 
-The best way to understand these is probably to just read the code. Check out [IAggregator](../blob/main/ReadApi/Aggregator.cs) and [IRateConverter](..blob/main/ReadApi/Utils/RateConversion.cs).
+The best way to understand these is probably to just read the code. Check out [IAggregator](../blob/main/ReadApi/Aggregator.cs) and [IRateConverter](../blob/main/ReadApi/Utils/RateConversion.cs).
